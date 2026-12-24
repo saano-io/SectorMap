@@ -1,4 +1,16 @@
-# SectorMap
+# SectorMap · by SAANO
+
+<a href="https://fkamanzi.github.io/SectorMap/"><img src="demo.svg" alt="SectorMap walk-through: cell rows become sector wedges on a map, a same-PCI pair is flagged, sectors export to Google Earth, QGIS, Shapefile and MapInfo" width="100%"></a>
+
+<p align="center">
+  <a href="https://fkamanzi.github.io/SectorMap/"><img src="https://img.shields.io/badge/Open%20SectorMap-free%2C%20in%20your%20browser-1F7A4D?style=for-the-badge&labelColor=0E2A1B" alt="Open SectorMap"></a>
+  <a href="https://github.com/fkamanzi/SectorMap/stargazers"><img src="https://img.shields.io/badge/%E2%AD%90%20Star%20it-helps%20RF%20engineers%20find%20it-F5A623?style=for-the-badge&labelColor=0E2A1B" alt="Star SectorMap"></a>
+  <a href="https://saano-io.pages.dev/"><img src="https://img.shields.io/badge/SAANO-more%20tools-4FC3F7?style=for-the-badge&labelColor=0E2A1B" alt="SAANO"></a>
+</p>
+
+**Drop a cell list, see every sector on a map, catch PCI and neighbour mistakes, export to QGIS, MapInfo or Google Earth.** Nothing to install, and the file never leaves your machine. A 100,000-cell list loads and is checked in seconds; every export format was read back with GDAL.
+
+> ⭐ **If SectorMap saved you an afternoon, [star this repository](https://github.com/fkamanzi/SectorMap).** It is free, and stars are how other engineers find it.
 
 Turn a cell list into sector wedges on a map, check PCIs and neighbours, and export the sectors to QGIS, MapInfo or Google Earth. It runs in your browser.
 
@@ -73,4 +85,17 @@ The full licence texts are inside `index.html`.
 
 This is an independent tool, not affiliated with or endorsed by any vendor or operator.
 
-Version 1.0, 7 Oct 2026. Prepared by Frutos
+
+## Built by SAANO
+
+SectorMap is made and maintained by **[SAANO AI Networks](https://saano-io.pages.dev/)** (SAANO AI NETWORKS LTD, Kigali), founded by Frutos Kamanzi after 18+ years in live operator networks. SAANO also runs [36 browser tools](https://saano-io.pages.dev/tools/) for telecom, banking, energy and public services, and delivers written root cause in 3 days at a [fixed price](https://saano-io.pages.dev/#prices).
+
+| Need | Ask SAANO |
+|---|---|
+| This tool shaped to your own exports or naming | A version built for your data |
+| A failure nobody has closed: attach, VoLTE, handover, session | Written root cause with fix, rollback and checks, **3 days** |
+| A recurring analysis your team does by hand | A browser tool that keeps the data on your machine |
+
+**Start:** [WhatsApp](https://wa.me/250788312423?text=Muraho%20Frutos.%20I%20use%20SectorMap%20and%20would%20like%20to%20talk%20about%20my%20network.) · [Email](mailto:fkamanzi@gmail.com?subject=SectorMap) · [LinkedIn](https://www.linkedin.com/company/saano-ai-networks/)
+
+<sub>Version 1.0, 7 Oct 2026 · SAANO AI NETWORKS LTD</sub>
