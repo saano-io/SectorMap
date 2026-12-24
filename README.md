@@ -92,6 +92,6 @@ SectorMap is made and maintained by **[SAANO AI Networks](https://saano-io.pages
 | A failure nobody has closed: attach, VoLTE, handover, session | Written root cause with fix, rollback and checks, **3 days** |
 | A recurring analysis your team does by hand | A browser tool that keeps the data on your machine |
 
-**Start:** [WhatsApp](https://wa.me/250788312423?text=Muraho%20Frutos.%20I%20use%20SectorMap%20and%20would%20like%20to%20talk%20about%20my%20network.) · [Email](mailto:fkamanzi@gmail.com?subject=SectorMap) · [LinkedIn](https://www.linkedin.com/company/saano-ai-networks/)
+**Start:** [WhatsApp](https://wa.me/250788312423?text=Muraho%20Frutos.%20I%20use%20SectorMap%20and%20would%20like%20to%20talk%20about%20my%20network.) · [Email](mailto:saanoainetworks@gmail.com?subject=SectorMap) · [LinkedIn](https://www.linkedin.com/company/saano-ai-networks/)
 
 <sub>Version 1.0, 7 Oct 2026 · SAANO AI NETWORKS LTD</sub>
