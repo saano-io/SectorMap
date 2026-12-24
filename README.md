@@ -4,19 +4,15 @@
 
 <p align="center">
   <a href="https://fkamanzi.github.io/SectorMap/"><img src="https://img.shields.io/badge/Open%20SectorMap-free%2C%20in%20your%20browser-1F7A4D?style=for-the-badge&labelColor=0E2A1B" alt="Open SectorMap"></a>
-  <a href="https://github.com/fkamanzi/SectorMap"><img src="https://img.shields.io/badge/%E2%AD%90%20Star%20it-helps%20RF%20engineers%20find%20it-F5A623?style=for-the-badge&labelColor=0E2A1B" alt="Star SectorMap"></a>
+  <a href="https://github.com/fkamanzi/SectorMap"><img src="https://img.shields.io/badge/Star%20it-helps%20RF%20engineers%20find%20it-F5A623?style=for-the-badge&labelColor=0E2A1B" alt="Star SectorMap"></a>
   <a href="https://saano-io.pages.dev/"><img src="https://img.shields.io/badge/SAANO-more%20tools-4FC3F7?style=for-the-badge&labelColor=0E2A1B" alt="SAANO"></a>
 </p>
 
 **Drop a cell list, see every sector on a map, catch PCI and neighbour mistakes, export to QGIS, MapInfo or Google Earth.** Nothing to install, and the file never leaves your machine. A 100,000-cell list loads and is checked in seconds; every export format was read back with GDAL.
 
-> ⭐ **If SectorMap saved you an afternoon, [star this repository](https://github.com/fkamanzi/SectorMap).** It is free, and stars are how other engineers find it.
+> If SectorMap saved you an afternoon, **[star this repository](https://github.com/fkamanzi/SectorMap)**. Stars are how other engineers find it.
 
-Turn a cell list into sector wedges on a map, check PCIs and neighbours, and export the sectors to QGIS, MapInfo or Google Earth. It runs in your browser.
-
-**Use it here: https://fkamanzi.github.io/SectorMap/**
-
-Open the link in Chrome or Edge on a laptop and drop your cell list in. There is nothing to install. The page opens with a made-up demo network so you can try it straight away.
+Open the link in Chrome or Edge on a laptop and drop your cell list in. The page opens with a made-up demo network so you can try it straight away.
 
 If the link doesn't load on your network, download the ZIP from https://github.com/fkamanzi/SectorMap/archive/refs/heads/main.zip, unzip it, and open `index.html` in Chrome or Edge. It works the same way.
 
