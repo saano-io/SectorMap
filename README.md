@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://fkamanzi.github.io/SectorMap/"><img src="https://img.shields.io/badge/Open%20SectorMap-free%2C%20in%20your%20browser-1F7A4D?style=for-the-badge&labelColor=0E2A1B" alt="Open SectorMap"></a>
-  <a href="https://github.com/fkamanzi/SectorMap/stargazers"><img src="https://img.shields.io/badge/%E2%AD%90%20Star%20it-helps%20RF%20engineers%20find%20it-F5A623?style=for-the-badge&labelColor=0E2A1B" alt="Star SectorMap"></a>
+  <a href="https://github.com/fkamanzi/SectorMap"><img src="https://img.shields.io/badge/%E2%AD%90%20Star%20it-helps%20RF%20engineers%20find%20it-F5A623?style=for-the-badge&labelColor=0E2A1B" alt="Star SectorMap"></a>
   <a href="https://saano-io.pages.dev/"><img src="https://img.shields.io/badge/SAANO-more%20tools-4FC3F7?style=for-the-badge&labelColor=0E2A1B" alt="SAANO"></a>
 </p>
 
